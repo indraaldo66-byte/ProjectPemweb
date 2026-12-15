@@ -1,0 +1,9 @@
+{
+  "name": "web-api-frontend",
+  "version": "1.0.0",
+  "description": "Frontend web berbasis Node.js (HTML, CSS, JS) dengan Web API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
